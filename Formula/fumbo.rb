@@ -9,7 +9,7 @@ class Fumbo < Formula
       url "https://github.com/algorethmpwd/fumbo/releases/download/v#{version}/fumbo-#{version}-macos.zip"
       # Filled by scripts/update-homebrew-formula.py from the GitHub release
       # asset digest once the macOS zip is attached to the release.
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "4dea135e465dd56e34a460c50cc7a92b88156e3487adde7b9636235429f80894"
     end
   end
 
